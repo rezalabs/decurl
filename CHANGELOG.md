@@ -23,4 +23,4 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 [Unreleased]: https://github.com/rezalabs/decurl/compare/v1.0.0...HEAD
 
-[1.0.0]: https://github.com/rezalabs/decurl/releases/tag/v1.0.0
+[1.0.0]: https://github.com/rezalabs/decurl/tree/v1.0.0

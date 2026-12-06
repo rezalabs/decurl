@@ -1,0 +1,6 @@
+# The repository stores LF and checks out whatever the committer's platform uses,
+# so line endings do not depend on each contributor's core.autocrlf setting.
+* text=auto
+
+*.png binary
+*.ico binary

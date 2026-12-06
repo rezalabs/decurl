@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="decurl - cURL to Code Converter">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#25252B" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="#0B0B0D"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+
+  <!-- Brand mark: the decurl brackets from public/icon.svg, scaled to 60px -->
+  <g transform="translate(90 76) scale(1.88)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <path d="M19 14c-8 0-12 4.5-12 12v12c0 7.5 4 12 12 12" stroke="#C89D3C"/>
+    <path d="M45 14c8 0 12 4.5 12 12v12c0 7.5-4 12-12 12" stroke="#E8E6E3"/>
+  </g>
+
+  <text x="222" y="140" font-family="'JetBrains Mono', Consolas, monospace" font-size="62" font-weight="700" fill="#E8E6E3">decurl</text>
+  <text x="92" y="212" font-family="'JetBrains Mono', Consolas, monospace" font-size="27" fill="#9C9A94">cURL to Node.js, Python, Go and Rust</text>
+
+  <!-- Language chips -->
+  <g font-family="'JetBrains Mono', Consolas, monospace" font-size="20" text-anchor="middle">
+    <rect x="90" y="258" width="112" height="44" rx="8" fill="#1A1A20" stroke="#25252B"/>
+    <text x="146" y="286" fill="#C89D3C">Node.js</text>
+
+    <rect x="216" y="258" width="104" height="44" rx="8" fill="#1A1A20" stroke="#25252B"/>
+    <text x="268" y="286" fill="#C89D3C">Python</text>
+
+    <rect x="334" y="258" width="76" height="44" rx="8" fill="#1A1A20" stroke="#25252B"/>
+    <text x="372" y="286" fill="#C89D3C">Go</text>
+
+    <rect x="424" y="258" width="90" height="44" rx="8" fill="#1A1A20" stroke="#25252B"/>
+    <text x="469" y="286" fill="#C89D3C">Rust</text>
+  </g>
+
+  <!-- Converted-code preview -->
+  <rect x="90" y="340" width="1020" height="212" rx="12" fill="#121216" stroke="#25252B"/>
+  <rect x="90" y="340" width="1020" height="40" rx="12" fill="#1A1A20"/>
+  <rect x="90" y="368" width="1020" height="12" fill="#1A1A20"/>
+  <circle cx="118" cy="360" r="5" fill="#E5484D"/>
+  <circle cx="136" cy="360" r="5" fill="#C89D3C"/>
+  <circle cx="154" cy="360" r="5" fill="#4CB782"/>
+  <text x="1084" y="366" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="16" fill="#6A6865">Node.js (Axios)</text>
+
+  <g font-family="'JetBrains Mono', Consolas, monospace" font-size="21">
+    <text x="120" y="420" fill="#9C9A94"><tspan fill="#C89D3C">import</tspan> axios <tspan fill="#C89D3C">from</tspan> <tspan fill="#A8C99A">"axios"</tspan>;</text>
+    <text x="120" y="456" fill="#9C9A94"><tspan fill="#C89D3C">const</tspan> response = <tspan fill="#C89D3C">await</tspan> axios({</text>
+    <text x="120" y="492" fill="#9C9A94">  method: <tspan fill="#A8C99A">"post"</tspan>, url: <tspan fill="#A8C99A">"https://api.example.com/users"</tspan></text>
+    <text x="120" y="528" fill="#9C9A94">});</text>
+  </g>
+
+  <text x="1110" y="600" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="19" fill="#6A6865">rezalabs.com</text>
+</svg>

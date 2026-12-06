@@ -1,0 +1,20 @@
+{
+  "name": "decurl | cURL to Code Converter",
+  "short_name": "decurl",
+  "description": "Convert cURL commands into Node.js, Python, Go, and Rust code snippets instantly.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0B0B0D",
+  "theme_color": "#0B0B0D",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "categories": ["developer", "productivity", "utilities"]
+}
